@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: 7759481cfc5eb4ea492322fbe262ae76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2782383100521689039
+    second: OP_Text6_Eng_0
+  - first:
+      213: 1912390225488341662
+    second: OP_Text6_Eng_1
+  - first:
+      213: -8806016855463839999
+    second: OP_Text6_Eng_2
+  - first:
+      213: 296828729455128308
+    second: OP_Text6_Eng_3
+  - first:
+      213: 3952054252421189832
+    second: OP_Text6_Eng_4
+  - first:
+      213: 736272834089760365
+    second: OP_Text6_Eng_5
+  - first:
+      213: -2326999931532781709
+    second: OP_Text6_Eng_6
+  - first:
+      213: -3205811436556773270
+    second: OP_Text6_Eng_7
+  - first:
+      213: 2209767919748124734
+    second: OP_Text6_Eng_8
+  - first:
+      213: -1678444544422209103
+    second: OP_Text6_Eng_9
+  - first:
+      213: -733601460844728495
+    second: OP_Text6_Eng_10
+  - first:
+      213: 2756921144438842656
+    second: OP_Text6_Eng_11
+  - first:
+      213: -806274658578469634
+    second: OP_Text6_Eng_12
+  - first:
+      213: 3058137780105579269
+    second: OP_Text6_Eng_13
+  - first:
+      213: -8375482354584391838
+    second: OP_Text6_Eng_14
+  - first:
+      213: 2241193093733912397
+    second: OP_Text6_Eng_15
+  - first:
+      213: 965434953701010926
+    second: OP_Text6_Eng_16
+  - first:
+      213: -160513627677044054
+    second: OP_Text6_Eng_17
+  - first:
+      213: -6404523175750594065
+    second: OP_Text6_Eng_18
+  - first:
+      213: 156987754180908022
+    second: OP_Text6_Eng_19
+  - first:
+      213: -67910091158874172
+    second: OP_Text6_Eng_20
+  - first:
+      213: 2518798733079158925
+    second: OP_Text6_Eng_21
+  - first:
+      213: 8376517115122644655
+    second: OP_Text6_Eng_22
+  - first:
+      213: -808329448402262282
+    second: OP_Text6_Eng_23
+  - first:
+      213: -9069215310194217154
+    second: OP_Text6_Eng_24
+  - first:
+      213: -2593689413658175388
+    second: OP_Text6_Eng_25
+  - first:
+      213: 5463222046776332120
+    second: OP_Text6_Eng_26
+  - first:
+      213: 806108363693199022
+    second: OP_Text6_Eng_27
+  - first:
+      213: 6482333259110199563
+    second: OP_Text6_Eng_28
+  - first:
+      213: 5394322480308132978
+    second: OP_Text6_Eng_29
+  - first:
+      213: 8612620756732329629
+    second: OP_Text6_Eng_30
+  - first:
+      213: 258981415216389728
+    second: OP_Text6_Eng_31
+  - first:
+      213: 92837177176738091
+    second: OP_Text6_Eng_32
+  - first:
+      213: 6910894457802795137
+    second: OP_Text6_Eng_33
+  - first:
+      213: 3597724350524831194
+    second: OP_Text6_Eng_34
+  - first:
+      213: -4930144061352778990
+    second: OP_Text6_Eng_35
+  - first:
+      213: 2411811945125430042
+    second: OP_Text6_Eng_36
+  - first:
+      213: 7065935155594759115
+    second: OP_Text6_Eng_37
+  - first:
+      213: -3950901312170186682
+    second: OP_Text6_Eng_38
+  - first:
+      213: -7468368034238909613
+    second: OP_Text6_Eng_39
+  - first:
+      213: -8021452325195940388
+    second: OP_Text6_Eng_40
+  - first:
+      213: -207581512139373806
+    second: OP_Text6_Eng_41
+  - first:
+      213: -5718839808496919639
+    second: OP_Text6_Eng_42
+  - first:
+      213: 6666387293948463069
+    second: OP_Text6_Eng_43
+  - first:
+      213: 2002659680718526783
+    second: OP_Text6_Eng_44
+  - first:
+      213: 1422960154234809483
+    second: OP_Text6_Eng_45
+  - first:
+      213: 7397595997297760491
+    second: OP_Text6_Eng_46
+  - first:
+      213: -1205487211564993342
+    second: OP_Text6_Eng_47
+  - first:
+      213: -7738024625508014103
+    second: OP_Text6_Eng_48
+  - first:
+      213: 7114510831844883134
+    second: OP_Text6_Eng_49
+  - first:
+      213: 6433106590384011225
+    second: OP_Text6_Eng_50
+  - first:
+      213: 6484810990235965350
+    second: OP_Text6_Eng_51
+  - first:
+      213: 4127083359390684181
+    second: OP_Text6_Eng_52
+  - first:
+      213: 1327127986116748322
+    second: OP_Text6_Eng_53
+  - first:
+      213: 3668848361147985608
+    second: OP_Text6_Eng_54
+  - first:
+      213: -2901840816443585665
+    second: OP_Text6_Eng_55
+  - first:
+      213: 3395520188458345262
+    second: OP_Text6_Eng_56
+  - first:
+      213: 5050561335603167848
+    second: OP_Text6_Eng_57
+  - first:
+      213: 3659311178557179322
+    second: OP_Text6_Eng_58
+  - first:
+      213: 507675999413876577
+    second: OP_Text6_Eng_59
+  - first:
+      213: 6704988519936129043
+    second: OP_Text6_Eng_60
+  - first:
+      213: 8718561105523553591
+    second: OP_Text6_Eng_61
+  - first:
+      213: 5205842218545666252
+    second: OP_Text6_Eng_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 3
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OP_Text6_Eng_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 465
+        width: 57
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf25af20b20d9620800000000000000
+      internalID: 2782383100521689039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 467
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a692e17cc2a8a10800000000000000
+      internalID: 1912390225488341662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_2
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 468
+        width: 38
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107b9f3835ebac580800000000000000
+      internalID: -8806016855463839999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_3
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 514
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fead42282c8e1400800000000000000
+      internalID: 296828729455128308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_4
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 499
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c013a8576488d630800000000000000
+      internalID: 3952054252421189832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_5
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 465
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66b0bddd34c73a00800000000000000
+      internalID: 736272834089760365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_6
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 468
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37751a824e5d4bfd0800000000000000
+      internalID: -2326999931532781709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_7
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 465
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68162bcb7ba283d0800000000000000
+      internalID: -3205811436556773270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 468
+        width: 22
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3014a4173caaae10800000000000000
+      internalID: 2209767919748124734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_9
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 467
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b995826497f4b8e0800000000000000
+      internalID: -1678444544422209103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_10
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 385
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f64afab59b1d5f0800000000000000
+      internalID: -733601460844728495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_11
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 387
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0256a009c2d824620800000000000000
+      internalID: 2756921144438842656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_12
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 328
+        width: 29
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efce70848798fc4f0800000000000000
+      internalID: -806274658578469634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_13
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 384
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b0569bb10b07a20800000000000000
+      internalID: 3058137780105579269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_14
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 380
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fe1787c2f44cb80800000000000000
+      internalID: -8375482354584391838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_15
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 345
+        width: 23
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f81119e315a1f10800000000000000
+      internalID: 2241193093733912397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_16
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 328
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed281da9f9e56d00800000000000000
+      internalID: 965434953701010926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_17
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 355
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa253b0c4bdb5cdf0800000000000000
+      internalID: -160513627677044054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_18
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 355
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe111a1ba109e17a0800000000000000
+      internalID: -6404523175750594065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_19
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 355
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f31a0ad78bbd2200800000000000000
+      internalID: 156987754180908022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_20
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 326
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c79fc3c12cbe0ff0800000000000000
+      internalID: -67910091158874172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_21
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 313
+        width: 53
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8023e14a1294f220800000000000000
+      internalID: 2518798733079158925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_22
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 314
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa67ddd7fed5f3470800000000000000
+      internalID: 8376517115122644655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_23
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 314
+        width: 68
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6ee7e36ac38c4f0800000000000000
+      internalID: -808329448402262282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_24
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 313
+        width: 70
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fe654e9bca32280800000000000000
+      internalID: -9069215310194217154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_25
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 313
+        width: 53
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4689631683d510cd0800000000000000
+      internalID: -2593689413658175388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_26
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 310
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f8f23918341db40800000000000000
+      internalID: 5463222046776332120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_27
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 313
+        width: 70
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae876c294fdf2b00800000000000000
+      internalID: 806108363693199022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_28
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 314
+        width: 68
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01b6f811cfd5f950800000000000000
+      internalID: 6482333259110199563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_29
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 314
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c9baa27bb7cda40800000000000000
+      internalID: 5394322480308132978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_30
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 310
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ebf2652fc268770800000000000000
+      internalID: 8612620756732329629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_31
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 315
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e96699936189300800000000000000
+      internalID: 258981415216389728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_32
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 327
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29c197bbe2d94100800000000000000
+      internalID: 92837177176738091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_33
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 233
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1882d85d4ed68ef50800000000000000
+      internalID: 6910894457802795137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_34
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 234
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad53ec83c3fade130800000000000000
+      internalID: 3597724350524831194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_35
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 233
+        width: 29
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213e093e81c949bb0800000000000000
+      internalID: -4930144061352778990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_36
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 289
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13ce3e8f2a787120800000000000000
+      internalID: 2411811945125430042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_37
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 232
+        width: 31
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb8b2b469e3f0260800000000000000
+      internalID: 7065935155594759115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_38
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 232
+        width: 31
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648a87970349b29c0800000000000000
+      internalID: -3950901312170186682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_39
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 234
+        width: 46
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353be4b87d60b5890800000000000000
+      internalID: -7468368034238909613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_40
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 233
+        width: 32
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddf6f51c931ea090800000000000000
+      internalID: -8021452325195940388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_41
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 233
+        width: 55
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2138efae6b58e1df0800000000000000
+      internalID: -207581512139373806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_42
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 234
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab9d2f6e7992a0b0800000000000000
+      internalID: -5718839808496919639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_43
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 231
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7c9fe7ce3c38c50800000000000000
+      internalID: 6666387293948463069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_44
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 223
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39993b7e50eacb10800000000000000
+      internalID: 2002659680718526783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_45
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 233
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c63ba98be5fb310800000000000000
+      internalID: 1422960154234809483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_46
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 234
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8d8ca8d5a89a660800000000000000
+      internalID: 7397595997297760491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_47
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 116
+        width: 32
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4746d94cf354fe0800000000000000
+      internalID: -1205487211564993342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_48
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 133
+        width: 23
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7ae55d9930d9490800000000000000
+      internalID: -7738024625508014103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_49
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 173
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba78c248e1dbb260800000000000000
+      internalID: 7114510831844883134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_50
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 174
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d730122c5cf64950800000000000000
+      internalID: 6433106590384011225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_51
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 114
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a75094dc3daef950800000000000000
+      internalID: 6484810990235965350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_52
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 106
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51458eaf278564930800000000000000
+      internalID: 4127083359390684181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_53
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 116
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224e7f73fd7ea6210800000000000000
+      internalID: 1327127986116748322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_54
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 117
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ceeff4652e5ae230800000000000000
+      internalID: 3668848361147985608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_55
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 117
+        width: 38
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b862de6279ab7d0800000000000000
+      internalID: -2901840816443585665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_56
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 116
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e232ab40f9f4f1f20800000000000000
+      internalID: 3395520188458345262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_57
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 115
+        width: 104
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86203f496c2371640800000000000000
+      internalID: 5050561335603167848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_58
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 106
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab54488012c78c230800000000000000
+      internalID: 3659311178557179322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_59
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 114
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1673e06b1a0ab0700800000000000000
+      internalID: 507675999413876577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_60
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 116
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3187dd9c887ec0d50800000000000000
+      internalID: 6704988519936129043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_61
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 117
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735b44fe12d8ef870800000000000000
+      internalID: 8718561105523553591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OP_Text6_Eng_62
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 115
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc855218aedde3840800000000000000
+      internalID: 5205842218545666252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OP_Text6_Eng_0: 2782383100521689039
+      OP_Text6_Eng_1: 1912390225488341662
+      OP_Text6_Eng_10: -733601460844728495
+      OP_Text6_Eng_11: 2756921144438842656
+      OP_Text6_Eng_12: -806274658578469634
+      OP_Text6_Eng_13: 3058137780105579269
+      OP_Text6_Eng_14: -8375482354584391838
+      OP_Text6_Eng_15: 2241193093733912397
+      OP_Text6_Eng_16: 965434953701010926
+      OP_Text6_Eng_17: -160513627677044054
+      OP_Text6_Eng_18: -6404523175750594065
+      OP_Text6_Eng_19: 156987754180908022
+      OP_Text6_Eng_2: -8806016855463839999
+      OP_Text6_Eng_20: -67910091158874172
+      OP_Text6_Eng_21: 2518798733079158925
+      OP_Text6_Eng_22: 8376517115122644655
+      OP_Text6_Eng_23: -808329448402262282
+      OP_Text6_Eng_24: -9069215310194217154
+      OP_Text6_Eng_25: -2593689413658175388
+      OP_Text6_Eng_26: 5463222046776332120
+      OP_Text6_Eng_27: 806108363693199022
+      OP_Text6_Eng_28: 6482333259110199563
+      OP_Text6_Eng_29: 5394322480308132978
+      OP_Text6_Eng_3: 296828729455128308
+      OP_Text6_Eng_30: 8612620756732329629
+      OP_Text6_Eng_31: 258981415216389728
+      OP_Text6_Eng_32: 92837177176738091
+      OP_Text6_Eng_33: 6910894457802795137
+      OP_Text6_Eng_34: 3597724350524831194
+      OP_Text6_Eng_35: -4930144061352778990
+      OP_Text6_Eng_36: 2411811945125430042
+      OP_Text6_Eng_37: 7065935155594759115
+      OP_Text6_Eng_38: -3950901312170186682
+      OP_Text6_Eng_39: -7468368034238909613
+      OP_Text6_Eng_4: 3952054252421189832
+      OP_Text6_Eng_40: -8021452325195940388
+      OP_Text6_Eng_41: -207581512139373806
+      OP_Text6_Eng_42: -5718839808496919639
+      OP_Text6_Eng_43: 6666387293948463069
+      OP_Text6_Eng_44: 2002659680718526783
+      OP_Text6_Eng_45: 1422960154234809483
+      OP_Text6_Eng_46: 7397595997297760491
+      OP_Text6_Eng_47: -1205487211564993342
+      OP_Text6_Eng_48: -7738024625508014103
+      OP_Text6_Eng_49: 7114510831844883134
+      OP_Text6_Eng_5: 736272834089760365
+      OP_Text6_Eng_50: 6433106590384011225
+      OP_Text6_Eng_51: 6484810990235965350
+      OP_Text6_Eng_52: 4127083359390684181
+      OP_Text6_Eng_53: 1327127986116748322
+      OP_Text6_Eng_54: 3668848361147985608
+      OP_Text6_Eng_55: -2901840816443585665
+      OP_Text6_Eng_56: 3395520188458345262
+      OP_Text6_Eng_57: 5050561335603167848
+      OP_Text6_Eng_58: 3659311178557179322
+      OP_Text6_Eng_59: 507675999413876577
+      OP_Text6_Eng_6: -2326999931532781709
+      OP_Text6_Eng_60: 6704988519936129043
+      OP_Text6_Eng_61: 8718561105523553591
+      OP_Text6_Eng_62: 5205842218545666252
+      OP_Text6_Eng_7: -3205811436556773270
+      OP_Text6_Eng_8: 2209767919748124734
+      OP_Text6_Eng_9: -1678444544422209103
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

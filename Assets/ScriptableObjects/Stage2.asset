@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27cd76e8810e4ce3984336c27dc2f82, type: 3}
+  m_Name: Stage2
+  m_EditorClassIdentifier: Assembly-CSharp::KuzuSamurai.Data.StageConfig
+  playMode: 1
+  stageId: 2
+  stageName: Stage 2
+  timeLimitSec: 100
+  playerMaxHp: 10
+  multiplierMax: 1.5
+  enableKuzuMusou: 0
+  musou: {fileID: 0}
+  enemyOrder:
+  - {fileID: 11400000, guid: 884b334d598444a52ae97f4b851ca623, type: 2}
+  - {fileID: 11400000, guid: 0b7a2da4ddb3d4cd59e9d7ad6ff7b4f0, type: 2}
+  - {fileID: 11400000, guid: 18988fee27a1f4b03b115f506b52eb64, type: 2}
+  - {fileID: 11400000, guid: 8821249eb477843d49757b9d59b58720, type: 2}
+  - {fileID: 11400000, guid: 7a0d91c39367c4c3eac3879a9ffce034, type: 2}
+  - {fileID: 11400000, guid: 856a34323b2c04fe59f1db7c44cc9cb6, type: 2}
+  - {fileID: 11400000, guid: 74c5e278d78f34b028c319702f1b4746, type: 2}
+  - {fileID: 11400000, guid: 635dbc67f9ee5441eb274ae0e14fd75b, type: 2}
+  - {fileID: 11400000, guid: 6ac09625d10344e45a3452457bca3fa8, type: 2}
+  - {fileID: 11400000, guid: 290c5736d930e473ab56ecf47a5d3660, type: 2}
+  - {fileID: 11400000, guid: 1ce1fa45405554e43b7f74106c710f88, type: 2}
+  - {fileID: 11400000, guid: cc53bbc0e282046c9841e94fe2c6cd33, type: 2}
+  - {fileID: 11400000, guid: a272a29455c6540a583711445132ea62, type: 2}
+  - {fileID: 11400000, guid: a33a408d9e2d647d8b39766bd227f881, type: 2}
+  - {fileID: 11400000, guid: 2c505cf5cae7440179aad02deb7102fa, type: 2}
+  - {fileID: 11400000, guid: 25eb04bffcaf342df8f22d07286a7fc2, type: 2}
+  - {fileID: 11400000, guid: bf94b9fe712e444d8a9fa63c04b0c30d, type: 2}
+  - {fileID: 11400000, guid: 05eff57f1c43d418cb314ea969a4fdd7, type: 2}
+  - {fileID: 11400000, guid: 734e2012992f64caca4ca5e6121a9eb6, type: 2}
+  - {fileID: 11400000, guid: bc47b21fe0af541adbd46e44d7cbbbcd, type: 2}
+  - {fileID: 11400000, guid: 04a80a37c69be484690775a2994cbd06, type: 2}
+  - {fileID: 11400000, guid: bec59df32666e4472ad9c669ee6cde4c, type: 2}
+  - {fileID: 11400000, guid: 3dd910702901649ed942e16458ef8818, type: 2}
+  - {fileID: 11400000, guid: 2f2fb9afd32b14a5c904952cb212da7b, type: 2}
+  - {fileID: 11400000, guid: 5718716ee30c048f29cf4e811664de20, type: 2}
+  - {fileID: 11400000, guid: 850a9b223626647478da1e84c1d3b5d1, type: 2}
+  - {fileID: 11400000, guid: ea294a4877c1d4ff5a0adfcf77b8d4ae, type: 2}
+  - {fileID: 11400000, guid: 415ed191e3eba46b1a3ca592e20c151c, type: 2}
+  - {fileID: 11400000, guid: f8444a0665dc74a2bbe333d242649c11, type: 2}
+  - {fileID: 11400000, guid: 6418178696d364bcba59835a3d50512d, type: 2}
+  - {fileID: 11400000, guid: 8853486f9e36643d9bc72bb733c73d53, type: 2}
+  - {fileID: 11400000, guid: d6ddc34c6056c41e385045b5538a9a88, type: 2}
+  - {fileID: 11400000, guid: aa6c8cad7f2ab43b2b0734de10b2f286, type: 2}
+  - {fileID: 11400000, guid: 2549d022110b44f488e9163ba01c77bf, type: 2}
+  - {fileID: 11400000, guid: c38013f956b964c94ae5595c36544266, type: 2}
+  - {fileID: 11400000, guid: 927b1a6ec257a4b0a9a94f745d1569a4, type: 2}
+  rankSS: 150000
+  rankS: 125000
+  rankA: 100000
+  rankB: 50000
+  rankC: 15000

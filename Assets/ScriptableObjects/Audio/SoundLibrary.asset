@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89aaebe27040345f0a6c83289aedc338, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::KuzuSamurai.Audio.SoundLibrary
+  bgm:
+  - key: Battle
+    clip: {fileID: 8300000, guid: eb712af2503244531a2747752e843c9d, type: 3}
+  se:
+  - key: LoseVoice
+    clip: {fileID: 8300000, guid: 1146d388ffe274caabb0af3115c00167, type: 3}
+  - key: Musou_Fail
+    clip: {fileID: 8300000, guid: a3e5c229daaa04cb88534def26f5cc6e, type: 3}
+  - key: Sword_Big
+    clip: {fileID: 8300000, guid: 363b211db3d234ac7b7d01e358b25be0, type: 3}
+  - key: Taoreru
+    clip: {fileID: 8300000, guid: 518ae2c2ad0aa4e8dbd4307448251efa, type: 3}
+  - key: Warai_Sample
+    clip: {fileID: 8300000, guid: 2c4348e25db074bdab1711d1a8484fff, type: 3}

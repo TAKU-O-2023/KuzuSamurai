@@ -1,0 +1,40 @@
+# Unity
+Library/
+Temp/
+Logs/
+Obj/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Build
+Build/
+Builds/
+
+# Visual Studio / Rider
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# VS Code / Visual Studio config
+.vscode/
+.vs/
+*.vsconfig
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Crash logs
+mono_crash.*

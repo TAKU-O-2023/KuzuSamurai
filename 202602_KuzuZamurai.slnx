@@ -1,0 +1,8 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Unity.BuildReportInspector.Editor.csproj" />
+  <Project Path="AllIn1SpriteShaderAssembly.csproj" />
+  <Project Path="GoogleMobileAds.Editor.csproj" />
+  <Project Path="Unity.BuildReportInspector.Editor.Mobile.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+</Solution>
